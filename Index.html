@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio Links - Andressa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 50%, #ffa726 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(255, 107, 53, 0.3);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .glow {
+            box-shadow: 0 0 20px rgba(255, 107, 53, 0.5);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, #ff6b35, #ff8c42);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="min-h-screen gradient-bg">
+    <div class="container mx-auto px-4 py-8 max-w-md">
+        <!-- Header com Avatar -->
+        <div class="text-center mb-8">
+            <div class="relative inline-block">
+                <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center text-4xl font-bold text-orange-500 mx-auto mb-4 glow floating">
+                    A
+                </div>
+                <div class="absolute -top-2 -right-2 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center pulse-animation">
+                    <span class="text-white text-xs">✨</span>
+                </div>
+            </div>
+            <h1 class="text-2xl font-bold text-white mb-2">Andressa Cristina</h1>
+            <p class="text-orange-100 text-sm">💰 Transformando vidas através do digital</p>
+        </div>
+
+        <!-- Links Container -->
+        <div class="space-y-4">
+            <!-- Novo Start -->
+            <div class="card-hover bg-white rounded-2xl p-6 shadow-lg border-l-4 border-orange-500">
+                <div class="flex items-center justify-between">
+                    <div class="flex-1">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-3">🚀</span>
+                            <h3 class="font-bold text-gray-800">Novo Start</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 mb-3">Treinamento completo do básico ao avançado para renda extra online sem aparecer</p>
+                        <span class="inline-block bg-orange-100 text-orange-600 text-xs px-3 py-1 rounded-full font-semibold">MAIS VENDIDO</span>
+                    </div>
+                    <div class="ml-4">
+                        <button onclick="openLink('https://pay.kiwify.com.br/CmsPj6t?afid=iUjmvgzv')" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105">
+                            Acessar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pack de Figurinhas -->
+            <div class="card-hover bg-white rounded-2xl p-6 shadow-lg border-l-4 border-orange-400">
+                <div class="flex items-center justify-between">
+                    <div class="flex-1">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-3">📱</span>
+                            <h3 class="font-bold text-gray-800">Pack de Figurinhas</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 mb-3">App exclusivo! Copie e cole no story sem encher a galeria do celular</p>
+                        <span class="inline-block bg-green-100 text-green-600 text-xs px-3 py-1 rounded-full font-semibold">INOVADOR</span>
+                    </div>
+                    <div class="ml-4">
+                        <button onclick="openLink('https://kiwify.app/kNUEibU?afid=ojGk2mK6')" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105">
+                            Baixar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PVV -->
+            <div class="card-hover bg-white rounded-2xl p-6 shadow-lg border-l-4 border-orange-300">
+                <div class="flex items-center justify-between">
+                    <div class="flex-1">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-3">🎬</span>
+                            <h3 class="font-bold text-gray-800">PVV - Canal de Mídias</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 mb-3">Stories, reels, anúncios. Chega de feed sem graça!</p>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-3 py-1 rounded-full font-semibold">CONTEÚDO</span>
+                    </div>
+                    <div class="ml-4">
+                        <button onclick="openLink('https://pay.cakto.com.br/q8csSuH?affiliate=eyYu2QHP')" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105">
+                            Entrar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Presente -->
+            <div class="card-hover bg-gradient-to-r from-orange-400 to-orange-500 rounded-2xl p-6 shadow-lg text-white glow">
+                <div class="flex items-center justify-between">
+                    <div class="flex-1">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-3">🎁</span>
+                            <h3 class="font-bold">Pegue seu Presente!</h3>
+                        </div>
+                        <p class="text-sm text-orange-100 mb-3">Conteúdo exclusivo e gratuito esperando por você</p>
+                        <span class="inline-block bg-white bg-opacity-20 text-white text-xs px-3 py-1 rounded-full font-semibold pulse-animation">GRÁTIS</span>
+                    </div>
+                    <div class="ml-4">
+                        <button onclick="openLink('https://t.me/+m4e_pT0L9Oo1Y2Ux')" class="bg-white text-orange-500 px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 hover:bg-orange-50">
+                            Resgatar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loja PLR -->
+            <div class="card-hover bg-white rounded-2xl p-6 shadow-lg border-l-4 border-orange-600">
+                <div class="flex items-center justify-between">
+                    <div class="flex-1">
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-3">🏪</span>
+                            <h3 class="font-bold text-gray-800">Sua Loja PLR</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 mb-3">Produtos prontos para vender e lucrar. Venda como seus ou como PLR</p>
+                        <span class="inline-block bg-yellow-100 text-yellow-600 text-xs px-3 py-1 rounded-full font-semibold">LUCRO DUPLO</span>
+                    </div>
+                    <div class="ml-4">
+                        <button onclick="openLink('https://andressa-cristina-nunes-sales-e08a.herospark.co/loja-plr-para-copiar-e-colar')" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105">
+                            Visitar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-8 text-white">
+            <p class="text-sm opacity-80">✨ Transforme sua vida digital hoje mesmo!</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <div class="w-2 h-2 bg-white rounded-full opacity-60"></div>
+                <div class="w-2 h-2 bg-white rounded-full opacity-80"></div>
+                <div class="w-2 h-2 bg-white rounded-full opacity-60"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openLink(url) {
+            // Adiciona um pequeno feedback visual
+            event.target.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                event.target.style.transform = 'scale(1)';
+            }, 150);
+            
+            // Abre o link
+            window.open(url, '_blank');
+        }
+
+        // Adiciona um efeito de partículas flutuantes
+        function createFloatingElements() {
+            const container = document.body;
+            for (let i = 0; i < 6; i++) {
+                const element = document.createElement('div');
+                element.innerHTML = ['💰', '✨', '🚀', '📱', '🎯', '💎'][i];
+                element.style.position = 'fixed';
+                element.style.fontSize = '20px';
+                element.style.opacity = '0.1';
+                element.style.pointerEvents = 'none';
+                element.style.zIndex = '-1';
+                element.style.left = Math.random() * 100 + '%';
+                element.style.top = Math.random() * 100 + '%';
+                element.style.animation = `floating ${3 + Math.random() * 2}s ease-in-out infinite`;
+                element.style.animationDelay = Math.random() * 2 + 's';
+                container.appendChild(element);
+            }
+        }
+
+        // Inicializa os elementos flutuantes
+        createFloatingElements();
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9797878ce68bd986',t:'MTc1NjkyNjQ0MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
